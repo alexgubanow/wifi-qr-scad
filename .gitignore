@@ -1,0 +1,5 @@
+# exported plates contain Wi-Fi passwords
+*.stl
+*.3mf
+*.svg
+*.dxf
